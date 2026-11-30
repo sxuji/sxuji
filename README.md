@@ -11,5 +11,6 @@ kod bilmeden başladım, tek aracım yapay zekâydı. burada videolarda gösterd
 | repo | ne işe yarar |
 |---|---|
 | [ikinci-beyin](https://github.com/sxuji/ikinci-beyin) | yapay zekân her sohbette seni hatırlasın diye birkaç sade not dosyası |
+| [ai-sozluk](https://github.com/sxuji/ai-sozluk) | yapay zekâ ve kod terimleri, sade türkçeyle ve örnekli |
 
 takıldığın yer olursa discord'da sor.
