@@ -5,7 +5,7 @@
   <a href="https://instagram.com/batuhan.artificial">instagram</a> &nbsp;/&nbsp;
   <a href="https://x.com/batuhan_ai">x</a> &nbsp;/&nbsp;
   <a href="https://discord.gg/t2Q6eHC4F7">discord</a> &nbsp;/&nbsp;
-  <a href="https://iceaos.com">iceaos.com</a>
+  <a href="https://iceaos.com/haberler">iceaos.com</a>
 </p>
 
 kod bilmeden başladım, tek aracım yapay zekâ oldu. videolarda kurduğum her şeyi burada açık paylaşıyorum: notlar, promptlar, şablonlar.
@@ -66,16 +66,16 @@ gösterdiğim her şeyi baştan sona, adım adım anlatıyorum.
 
 ## ICEAOS
 
-<p><a href="https://iceaos.com"><img src="iceaos-bant.svg" alt="ICEAOS: built on ice & chaos" width="100%"></a></p>
+<p><a href="https://iceaos.com/haberler"><img src="iceaos-bant.svg" alt="ICEAOS: built on ice & chaos" width="100%"></a></p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <sub>SİTE</sub>
-<h3><a href="https://iceaos.com">iceaos.com</a></h3>
-terimler, yapay zekâ haberleri ve blog. haberler discord'dan siteye kendiliğinden düşer.
+<h3><a href="https://iceaos.com/haberler">iceaos.com</a></h3>
+yapay zekâ haberleri ve terimler sözlüğü. haberler discord'dan siteye kendiliğinden düşer.
 <br><br>
-<a href="https://iceaos.com">siteye git →</a>
+<a href="https://iceaos.com/haberler">haberlere bak →</a> &nbsp;·&nbsp; <a href="https://iceaos.com/sozluk/">sözlük →</a>
 </td>
 <td width="50%" valign="top">
 <sub>BULUŞMA</sub>
@@ -95,10 +95,10 @@ kendi sunucunla çalışan uzak masaüstü. windows için tek dosya kurulum.
 </td>
 <td width="50%" valign="top">
 <sub>BOT</sub>
-<h3><a href="https://iceaos.com/haberler">ice&amp;chaos</a></h3>
+<h3><a href="https://discord.gg/t2Q6eHC4F7">ice&amp;chaos</a></h3>
 sunucunun kendi botu: yapay zekâ haberlerini toplar, türkçe anlatır, siteye taşır.
 <br><br>
-<a href="https://iceaos.com/haberler">haberlere bak →</a>
+<a href="https://discord.gg/t2Q6eHC4F7">#yz-haber'e bak →</a>
 </td>
 </tr>
 </table>
