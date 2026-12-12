@@ -1,0 +1,23 @@
+name: son videolar
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [profil-yenileme]
+    paths: [scripts/videolar.py, .github/workflows/videolar.yml]
+permissions:
+  contents: write
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/videolar.py
+      - name: değiştiyse kaydet
+        run: |
+          if git diff --quiet; then echo "değişiklik yok"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "son videolar güncellendi"
+          git push
