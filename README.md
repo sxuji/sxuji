@@ -47,6 +47,22 @@ gösterdiğim her şeyi baştan sona, adım adım anlatıyorum.
 <a href="https://youtube.com/@batuhanartificial">kanala git →</a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<sub>05 / SKILL</sub>
+<h3><a href="https://github.com/sxuji/claude-skilleri">claude skilleri</a></h3>
+claude'a kopyalayıp kullandığın iki hazır talimat: ses kaydından video kurgusu ve dükkân siteleri için google denetimi.
+<br><br>
+<a href="https://github.com/sxuji/claude-skilleri">skill'leri al →</a>
+</td>
+<td width="50%" valign="top">
+<sub>06 / KAYIT</sub>
+<h3><a href="https://github.com/sxuji/kayit-dugmesi">kayıt düğmesi</a></h3>
+obs ile ekran kaydını tek düğmeyle başlatıp durduran küçük windows aracı. düğme kayda girmez.
+<br><br>
+<a href="https://github.com/sxuji/kayit-dugmesi">nasıl kurulur →</a>
+</td>
+</tr>
 </table>
 
 ## nasıl çalışıyorum
