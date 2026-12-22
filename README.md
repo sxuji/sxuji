@@ -75,7 +75,14 @@ obs ile ekran kaydını tek düğmeyle başlatıp durduran küçük windows arac
 ## son videolar
 
 <!-- VIDEOLAR:BASLA -->
-<p><a href="https://youtube.com/@batuhanartificial">kanaldaki videolar →</a></p>
+<table><tr>
+<td width="60%" valign="top"><a href="https://www.youtube.com/watch?v=1ttpL0lNJsE"><img src="https://i.ytimg.com/vi/1ttpL0lNJsE/maxresdefault.jpg" alt="CLAUDE&#x27;U İPTAL ETTİYSEN BUNU İZLE! Opus 5.6 Neler Yapabiliyor?" width="100%"></a></td>
+<td width="40%" valign="top">
+<sub>YENİ VİDEO</sub>
+<h3><a href="https://www.youtube.com/watch?v=1ttpL0lNJsE">CLAUDE&#x27;U İPTAL ETTİYSEN BUNU İZLE! Opus 5.6 Neler Yapabiliyor?</a></h3>
+<a href="https://www.youtube.com/watch?v=1ttpL0lNJsE">videoyu izle →</a>
+</td>
+</tr></table>
 <!-- VIDEOLAR:BITIS -->
 
 <sub>bu bölüm her gün kanaldan kendiliğinden güncellenir.</sub>
