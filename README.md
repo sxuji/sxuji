@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.png" alt="batuhan artificial: yapay zekâyı sade türkçeyle anlatıyorum" width="100%"></p>
+<p align="center"><img src="banner.png" alt="batuhan artificial: git commit, kod bilmeden yaptım" width="100%"></p>
 
 <p align="center">
   <a href="https://youtube.com/@batuhanartificial">youtube</a> &nbsp;/&nbsp;
