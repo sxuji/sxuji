@@ -16,14 +16,41 @@ for e in kok.findall("a:entry", NS)[:ADET]:
 if not videolar:
     print("video bulunamadı, README değişmedi"); sys.exit(0)
 
-hucre = []
-for vid, baslik in videolar:
+
+
+def kapak(vid):
+    """Büyük kapak varsa onu, yoksa her videoda bulunan küçük kapağı verir."""
+    buyuk = f"https://i.ytimg.com/vi/{vid}/maxresdefault.jpg"
+    try:
+        urllib.request.urlopen(urllib.request.Request(buyuk, method="HEAD"), timeout=15)
+        return buyuk
+    except OSError:
+        return f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg"
+
+
+def adres(vid):
+    return f"https://www.youtube.com/watch?v={vid}"
+
+
+if len(videolar) == 1:
+    # Tek video varken üçte birlik hücre boş durur: kapak solda, başlık sağda.
+    vid, baslik = videolar[0]
     b = html.escape(baslik)
-    hucre.append(
-        f'<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v={vid}">'
-        f'<img src="https://i.ytimg.com/vi/{vid}/mqdefault.jpg" alt="{b}" width="100%"></a>'
-        f'<br><sub>{b}</sub></td>')
-blok = "<table><tr>\n" + "\n".join(hucre) + "\n</tr></table>"
+    blok = (
+        f'<table><tr>\n<td width="60%" valign="top"><a href="{adres(vid)}">'
+        f'<img src="{kapak(vid)}" alt="{b}" width="100%"></a></td>\n'
+        f'<td width="40%" valign="top">\n<sub>YENİ VİDEO</sub>\n'
+        f'<h3><a href="{adres(vid)}">{b}</a></h3>\n'
+        f'<a href="{adres(vid)}">videoyu izle →</a>\n</td>\n</tr></table>')
+else:
+    hucre = []
+    for vid, baslik in videolar:
+        b = html.escape(baslik)
+        hucre.append(
+            f'<td width="33%" valign="top"><a href="{adres(vid)}">'
+            f'<img src="{kapak(vid)}" alt="{b}" width="100%"></a>'
+            f'<br><sub>{b}</sub></td>')
+    blok = "<table><tr>\n" + "\n".join(hucre) + "\n</tr></table>"
 
 yol = "README.md"
 metin = open(yol, encoding="utf-8").read()
