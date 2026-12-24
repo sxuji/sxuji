@@ -111,10 +111,8 @@ her cumartesi 21:00 - 24:00 discord'da sesli buluşma. ne yaptığını göster,
 <tr>
 <td width="50%" valign="top">
 <sub>ARAÇ</sub>
-<h3><a href="https://github.com/sxuji/iceaos-remote">ICEAOS Remote</a></h3>
-kendi sunucunla çalışan uzak masaüstü. windows için tek dosya kurulum.
-<br><br>
-<a href="https://github.com/sxuji/iceaos-remote">nasıl çalışır →</a>
+<h3>ICEAOS Remote</h3>
+kendi sunucunla çalışan uzak masaüstü. şimdilik kapalı kullanımda.
 </td>
 <td width="50%" valign="top">
 <sub>BOT</sub>
