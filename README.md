@@ -76,12 +76,9 @@ obs ile ekran kaydını tek düğmeyle başlatıp durduran küçük windows arac
 
 <!-- VIDEOLAR:BASLA -->
 <table><tr>
-<td width="60%" valign="top"><a href="https://www.youtube.com/watch?v=1ttpL0lNJsE"><img src="https://i.ytimg.com/vi/1ttpL0lNJsE/maxresdefault.jpg" alt="CLAUDE&#x27;U İPTAL ETTİYSEN BUNU İZLE! Opus 5.6 Neler Yapabiliyor?" width="100%"></a></td>
-<td width="40%" valign="top">
-<sub>YENİ VİDEO</sub>
-<h3><a href="https://www.youtube.com/watch?v=1ttpL0lNJsE">CLAUDE&#x27;U İPTAL ETTİYSEN BUNU İZLE! Opus 5.6 Neler Yapabiliyor?</a></h3>
-<a href="https://www.youtube.com/watch?v=1ttpL0lNJsE">videoyu izle →</a>
-</td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=MS4pEbix-Nw"><img src="https://i.ytimg.com/vi/MS4pEbix-Nw/maxresdefault.jpg" alt="claude kendine serbest, bize yasak mı?" width="100%"></a><br><sub>claude kendine serbest, bize yasak mı?</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=OMukvP-Qu1A"><img src="https://i.ytimg.com/vi/OMukvP-Qu1A/maxresdefault.jpg" alt="claude opus 5.5 yapamadı, 5.6 beşte beş yaptı" width="100%"></a><br><sub>claude opus 5.5 yapamadı, 5.6 beşte beş yaptı</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=3XAqevcLcgs"><img src="https://i.ytimg.com/vi/3XAqevcLcgs/maxresdefault.jpg" alt="claude&#x27;u gerçekten nasıl kullanmalısın? (opus 5.6)" width="100%"></a><br><sub>claude&#x27;u gerçekten nasıl kullanmalısın? (opus 5.6)</sub></td>
 </tr></table>
 <!-- VIDEOLAR:BITIS -->
 
