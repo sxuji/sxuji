@@ -76,9 +76,9 @@ obs ile ekran kaydını tek düğmeyle başlatıp durduran küçük windows arac
 
 <!-- VIDEOLAR:BASLA -->
 <table><tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=MS4pEbix-Nw"><img src="https://i.ytimg.com/vi/MS4pEbix-Nw/maxresdefault.jpg" alt="claude kendine serbest, bize yasak mı?" width="100%"></a><br><sub>claude kendine serbest, bize yasak mı?</sub></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=OMukvP-Qu1A"><img src="https://i.ytimg.com/vi/OMukvP-Qu1A/maxresdefault.jpg" alt="claude opus 5.5 yapamadı, 5.6 beşte beş yaptı" width="100%"></a><br><sub>claude opus 5.5 yapamadı, 5.6 beşte beş yaptı</sub></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=3XAqevcLcgs"><img src="https://i.ytimg.com/vi/3XAqevcLcgs/maxresdefault.jpg" alt="claude&#x27;u gerçekten nasıl kullanmalısın? (opus 5.6)" width="100%"></a><br><sub>claude&#x27;u gerçekten nasıl kullanmalısın? (opus 5.6)</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=XQPTok5W-Oo"><img src="https://i.ytimg.com/vi/XQPTok5W-Oo/maxresdefault.jpg" alt="yapay zekâya sınırı kim koysun, devlet mi şirket mi?" width="100%"></a><br><sub>yapay zekâya sınırı kim koysun, devlet mi şirket mi?</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=wh6Ht07m5Es"><img src="https://i.ytimg.com/vi/wh6Ht07m5Es/maxresdefault.jpg" alt="mythos&#x27;a kapalı ortamdan çık dediler, çıktı" width="100%"></a><br><sub>mythos&#x27;a kapalı ortamdan çık dediler, çıktı</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=mYI7EoM5y3U"><img src="https://i.ytimg.com/vi/mYI7EoM5y3U/maxresdefault.jpg" alt="yapay zekâya vites tarif etme, adres ver" width="100%"></a><br><sub>yapay zekâya vites tarif etme, adres ver</sub></td>
 </tr></table>
 <!-- VIDEOLAR:BITIS -->
 
