@@ -76,9 +76,9 @@ obs ile ekran kaydını tek düğmeyle başlatıp durduran küçük windows arac
 
 <!-- VIDEOLAR:BASLA -->
 <table><tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=XQPTok5W-Oo"><img src="https://i.ytimg.com/vi/XQPTok5W-Oo/maxresdefault.jpg" alt="yapay zekâya sınırı kim koysun, devlet mi şirket mi?" width="100%"></a><br><sub>yapay zekâya sınırı kim koysun, devlet mi şirket mi?</sub></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=wh6Ht07m5Es"><img src="https://i.ytimg.com/vi/wh6Ht07m5Es/maxresdefault.jpg" alt="mythos&#x27;a kapalı ortamdan çık dediler, çıktı" width="100%"></a><br><sub>mythos&#x27;a kapalı ortamdan çık dediler, çıktı</sub></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=mYI7EoM5y3U"><img src="https://i.ytimg.com/vi/mYI7EoM5y3U/maxresdefault.jpg" alt="yapay zekâya vites tarif etme, adres ver" width="100%"></a><br><sub>yapay zekâya vites tarif etme, adres ver</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=wUgCsHj5-Wk"><img src="https://i.ytimg.com/vi/wUgCsHj5-Wk/maxresdefault.jpg" alt="klavyeyi bırak, claude&#x27;un listesinde asıl buna bak" width="100%"></a><br><sub>klavyeyi bırak, claude&#x27;un listesinde asıl buna bak</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=QDgDfu9arLE"><img src="https://i.ytimg.com/vi/QDgDfu9arLE/maxresdefault.jpg" alt="89 yaşındaki amca yapay zekâyla uygulama yaptı" width="100%"></a><br><sub>89 yaşındaki amca yapay zekâyla uygulama yaptı</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=LE5bSV9O1dE"><img src="https://i.ytimg.com/vi/LE5bSV9O1dE/maxresdefault.jpg" alt="düz oyunu 6 promptla gerçekçi yaptım" width="100%"></a><br><sub>düz oyunu 6 promptla gerçekçi yaptım</sub></td>
 </tr></table>
 <!-- VIDEOLAR:BITIS -->
 
