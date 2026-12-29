@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.png" alt="batuhan artificial: git commit, kod bilmeden yaptım" width="100%"></p>
+<p align="center"><img src="banner.png" alt="batuhan artificial" width="100%"></p>
 
 <p align="center">
   <a href="https://youtube.com/@batuhanartificial">youtube</a> &nbsp;/&nbsp;
@@ -7,7 +7,7 @@
   <a href="https://iceaos.com/haberler">iceaos.com</a>
 </p>
 
-kod bilmeden başladım, tek aracım yapay zekâ oldu. videolarda kurduğum her şeyi burada açık paylaşıyorum: notlar, promptlar, şablonlar.
+tek aracım yapay zekâ. videolarda kurduğum her şeyi burada açık paylaşıyorum: notlar, promptlar, şablonlar.
 
 [youtube](https://youtube.com/@batuhanartificial)'da süreci sade türkçeyle anlatıyorum. burada dosyaları indirip kendi yapay zekâna kurabilir, istediğin gibi değiştirebilirsin.
 
@@ -66,7 +66,6 @@ obs ile ekran kaydını tek düğmeyle başlatıp durduran küçük windows arac
 
 ## nasıl çalışıyorum
 
-- **kod yazmıyorum, tarif ediyorum.** ne istediğimi türkçe anlatıyorum, kodu yapay zekâ yazıyor.
 - **önce maket, sonra kod.** her işin önce görünen bir taslağı çıkıyor, beğenince yapılıyor.
 - **her iş ikinci kez denenir.** yazan oturum değil, ayrı bir oturum dener.
 - **hiçbir şey silinmez.** eski sürümler arşive gider, her şey geri alınabilir.
