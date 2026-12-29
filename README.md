@@ -4,7 +4,6 @@
   <a href="https://youtube.com/@batuhanartificial">youtube</a> &nbsp;/&nbsp;
   <a href="https://instagram.com/batuhan.artificial">instagram</a> &nbsp;/&nbsp;
   <a href="https://x.com/batuhan_ai">x</a> &nbsp;/&nbsp;
-  <a href="https://discord.gg/t2Q6eHC4F7">discord</a> &nbsp;/&nbsp;
   <a href="https://iceaos.com/haberler">iceaos.com</a>
 </p>
 
@@ -24,36 +23,36 @@ yapay zekân her sohbette seni hatırlasın. claude, chatgpt, codex ve cursor i�
 <a href="https://github.com/sxuji/ikinci-beyin">kendi ikinci beynini kur →</a>
 </td>
 <td width="50%" valign="top">
-<sub>02 / SÖZLÜK</sub>
+<sub>02 / PROMPT</sub>
+<h3><a href="https://github.com/sxuji/sorgu-promptu">beni sorguya çek</a></h3>
+chatgpt, claude ya da gemini'ye yapıştırılan tek prompt. neyi yarım bıraktığını senin cümlelerinle yüzüne koyuyor.
+<br><br>
+<a href="https://github.com/sxuji/sorgu-promptu">promptu al →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub>03 / OYUN</sub>
+<h3><a href="https://github.com/sxuji/oyun-promptlari">düz oyunu gerçekçi yap</a></h3>
+aynı oyun, aynı kamera, aynı taksi. arada altı katman var, her katman için bir prompt.
+<br><br>
+<a href="https://github.com/sxuji/oyun-promptlari">altı prompta bak →</a>
+</td>
+<td width="50%" valign="top">
+<sub>04 / SAHNE</sub>
+<h3><a href="https://github.com/sxuji/samuray-promptlari">düz sahneyi filme çevir</a></h3>
+bir samuray dövüşü, blender ve claude code ile. düz hâlinden film hâline altı prompt.
+<br><br>
+<a href="https://github.com/sxuji/samuray-promptlari">altı prompta bak →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub>05 / SÖZLÜK</sub>
 <h3><a href="https://github.com/sxuji/ai-sozluk">ai sözlük</a></h3>
 102 yapay zekâ ve kod terimi, her biri tek cümle ve bir örnekle. sitede de açık.
 <br><br>
 <a href="https://github.com/sxuji/ai-sozluk">terimlere bak →</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>03 / TOPLULUK</sub>
-<h3><a href="https://discord.gg/t2Q6eHC4F7">ICEAOS discord</a></h3>
-takıldığın yeri sor, yaptığını göster. yapay zekâ haberleri her gün #yz-haber'de.
-<br><br>
-<a href="https://discord.gg/t2Q6eHC4F7">sunucuya katıl →</a>
-</td>
-<td width="50%" valign="top">
-<sub>04 / İZLE</sub>
-<h3><a href="https://youtube.com/@batuhanartificial">youtube</a></h3>
-gösterdiğim her şeyi baştan sona, adım adım anlatıyorum.
-<br><br>
-<a href="https://youtube.com/@batuhanartificial">kanala git →</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>05 / SKILL</sub>
-<h3><a href="https://github.com/sxuji/claude-skilleri">claude skilleri</a></h3>
-claude'a kopyalayıp kullandığın iki hazır talimat: ses kaydından video kurgusu ve dükkân siteleri için google denetimi.
-<br><br>
-<a href="https://github.com/sxuji/claude-skilleri">skill'leri al →</a>
 </td>
 <td width="50%" valign="top">
 <sub>06 / KAYIT</sub>
@@ -88,49 +87,12 @@ obs ile ekran kaydını tek düğmeyle başlatıp durduran küçük windows arac
 
 <p><a href="https://iceaos.com/haberler"><img src="iceaos-bant.svg" alt="ICEAOS: built on ice & chaos" width="100%"></a></p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>SİTE</sub>
-<h3><a href="https://iceaos.com/haberler">iceaos.com</a></h3>
-yapay zekâ haberleri ve terimler sözlüğü. haberler discord'dan siteye kendiliğinden düşer.
-<br><br>
-<a href="https://iceaos.com/haberler">haberlere bak →</a> &nbsp;·&nbsp; <a href="https://iceaos.com/sozluk/">sözlük →</a>
-</td>
-<td width="50%" valign="top">
-<sub>BULUŞMA</sub>
-<h3><a href="https://discord.gg/t2Q6eHC4F7">after hours</a></h3>
-her cumartesi 21:00 - 24:00 discord'da sesli buluşma. ne yaptığını göster, birlikte kuralım.
-<br><br>
-<a href="https://discord.gg/t2Q6eHC4F7">discord'a gel →</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>ARAÇ</sub>
-<h3>ICEAOS Remote</h3>
-kendi sunucunla çalışan uzak masaüstü. şimdilik kapalı kullanımda.
-</td>
-<td width="50%" valign="top">
-<sub>BOT</sub>
-<h3><a href="https://discord.gg/t2Q6eHC4F7">ice&amp;chaos</a></h3>
-sunucunun kendi botu: yapay zekâ haberlerini toplar, türkçe anlatır, siteye taşır.
-<br><br>
-<a href="https://discord.gg/t2Q6eHC4F7">#yz-haber'e bak →</a>
-</td>
-</tr>
-</table>
-
-## şu an üzerinde çalıştıklarım
-
-- **haber detay sayfaları:** her büyük haberin türkçe, 4-6 paragraflık anlatımı
-- **ICEAOS Radyo:** discord için müzik botu
-- **ice & chaos:** küçük bir tarayıcı oyunu
+yapay zekâ haberleri ve terimler sözlüğü, sade türkçeyle. [haberlere bak →](https://iceaos.com/haberler) &nbsp;·&nbsp; [sözlük →](https://iceaos.com/sozluk/)
 
 ## kullandığım araçlar
 
-`Claude Code` · `Claude` · `Cloudflare Workers` · `Discord` · `GitHub` · `VS Code` · `RustDesk`
+`Claude Code` · `Claude` · `Blender` · `three.js` · `Cloudflare Workers` · `GitHub` · `VS Code`
 
 <br>
 
-<p align="center"><sub>takıldığın yer olursa <a href="https://discord.gg/t2Q6eHC4F7">discord</a>'da sor.</sub></p>
+<p align="center"><sub>takıldığın yer olursa instagram'dan yaz: <a href="https://instagram.com/batuhan.artificial">@batuhan.artificial</a></sub></p>
