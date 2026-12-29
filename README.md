@@ -84,7 +84,7 @@ obs ile ekran kaydını tek düğmeyle başlatıp durduran küçük windows arac
 
 ## ICEAOS
 
-<p><a href="https://iceaos.com/haberler"><img src="iceaos-bant.svg" alt="ICEAOS: built on ice & chaos" width="100%"></a></p>
+<p><a href="https://iceaos.com/haberler"><img src="iceaos-bant.png" alt="ICEAOS: built on ice & chaos" width="100%"></a></p>
 
 yapay zekâ haberleri ve terimler sözlüğü, sade türkçeyle. [haberlere bak →](https://iceaos.com/haberler) &nbsp;·&nbsp; [sözlük →](https://iceaos.com/sozluk/)
 
