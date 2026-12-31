@@ -74,9 +74,9 @@ obs ile ekran kaydını tek düğmeyle başlatıp durduran küçük windows arac
 
 <!-- VIDEOLAR:BASLA -->
 <table><tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=BHLQfWBbAWY"><img src="https://i.ytimg.com/vi/BHLQfWBbAWY/maxresdefault.jpg" alt="yapay zekaya beş kez &quot;daha iyisini yap&quot; dedim, nokta gezegene dönüştü" width="100%"></a><br><sub>yapay zekaya beş kez &quot;daha iyisini yap&quot; dedim, nokta gezegene dönüştü</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=8pVuVZI4Ltg"><img src="https://i.ytimg.com/vi/8pVuVZI4Ltg/maxresdefault.jpg" alt="2 yapay zeka şirketi, 2 özür" width="100%"></a><br><sub>2 yapay zeka şirketi, 2 özür</sub></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=kn0HOrLqc1E"><img src="https://i.ytimg.com/vi/kn0HOrLqc1E/maxresdefault.jpg" alt="bu video kaç dolara yapıldı?" width="100%"></a><br><sub>bu video kaç dolara yapıldı?</sub></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=pQa6WSwCXlk"><img src="https://i.ytimg.com/vi/pQa6WSwCXlk/maxresdefault.jpg" alt="cevap yanlış ama yazı çok güzel" width="100%"></a><br><sub>cevap yanlış ama yazı çok güzel</sub></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=0l7ozeG0PUY"><img src="https://i.ytimg.com/vi/0l7ozeG0PUY/maxresdefault.jpg" alt="claude&#x27;da bu nick&#x27;i biz aldık" width="100%"></a><br><sub>claude&#x27;da bu nick&#x27;i biz aldık</sub></td>
 </tr></table>
 <!-- VIDEOLAR:BITIS -->
 
