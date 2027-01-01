@@ -19,9 +19,9 @@ tek aracım yapay zekâ. ne yaptığımı ve nasıl yaptığımı [youtube](http
 
 <!-- VIDEOLAR:BASLA -->
 <table><tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=luKFNsUyS9I"><img src="https://i.ytimg.com/vi/luKFNsUyS9I/maxresdefault.jpg" alt="sohbet başlıkların 2,5 yıldır kime gidiyormuş?" width="100%"></a><br><sub>sohbet başlıkların 2,5 yıldır kime gidiyormuş?</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=__YENuZ_8ag"><img src="https://i.ytimg.com/vi/__YENuZ_8ag/maxresdefault.jpg" alt="yapay zekaya yaptırdığın fotoğrafı sakın böyle paylaşma" width="100%"></a><br><sub>yapay zekaya yaptırdığın fotoğrafı sakın böyle paylaşma</sub></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=BHLQfWBbAWY"><img src="https://i.ytimg.com/vi/BHLQfWBbAWY/maxresdefault.jpg" alt="yapay zekaya beş kez &quot;daha iyisini yap&quot; dedim, nokta gezegene dönüştü" width="100%"></a><br><sub>yapay zekaya beş kez &quot;daha iyisini yap&quot; dedim, nokta gezegene dönüştü</sub></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=8pVuVZI4Ltg"><img src="https://i.ytimg.com/vi/8pVuVZI4Ltg/maxresdefault.jpg" alt="2 yapay zeka şirketi, 2 özür" width="100%"></a><br><sub>2 yapay zeka şirketi, 2 özür</sub></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=kn0HOrLqc1E"><img src="https://i.ytimg.com/vi/kn0HOrLqc1E/maxresdefault.jpg" alt="bu video kaç dolara yapıldı?" width="100%"></a><br><sub>bu video kaç dolara yapıldı?</sub></td>
 </tr></table>
 <!-- VIDEOLAR:BITIS -->
 
