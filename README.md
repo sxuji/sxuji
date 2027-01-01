@@ -7,62 +7,7 @@
   <a href="https://iceaos.com/haberler">iceaos.com</a>
 </p>
 
-tek aracım yapay zekâ. videolarda kurduğum her şeyi burada açık paylaşıyorum: notlar, promptlar, şablonlar.
-
-[youtube](https://youtube.com/@batuhanartificial)'da süreci sade türkçeyle anlatıyorum. burada dosyaları indirip kendi yapay zekâna kurabilir, istediğin gibi değiştirebilirsin.
-
-## buradan başla
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>01 / HAFIZA</sub>
-<h3><a href="https://github.com/sxuji/ikinci-beyin">ikinci beyin</a></h3>
-yapay zekân her sohbette seni hatırlasın. claude, chatgpt, codex ve cursor için birkaç sade not dosyası, kurulum yok.
-<br><br>
-<a href="https://github.com/sxuji/ikinci-beyin">kendi ikinci beynini kur →</a>
-</td>
-<td width="50%" valign="top">
-<sub>02 / PROMPT</sub>
-<h3><a href="https://github.com/sxuji/sorgu-promptu">beni sorguya çek</a></h3>
-chatgpt, claude ya da gemini'ye yapıştırılan tek prompt. neyi yarım bıraktığını senin cümlelerinle yüzüne koyuyor.
-<br><br>
-<a href="https://github.com/sxuji/sorgu-promptu">promptu al →</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>03 / OYUN</sub>
-<h3><a href="https://github.com/sxuji/oyun-promptlari">düz oyunu gerçekçi yap</a></h3>
-aynı oyun, aynı kamera, aynı taksi. arada altı katman var, her katman için bir prompt.
-<br><br>
-<a href="https://github.com/sxuji/oyun-promptlari">altı prompta bak →</a>
-</td>
-<td width="50%" valign="top">
-<sub>04 / SAHNE</sub>
-<h3><a href="https://github.com/sxuji/samuray-promptlari">düz sahneyi filme çevir</a></h3>
-bir samuray dövüşü, blender ve claude code ile. düz hâlinden film hâline altı prompt.
-<br><br>
-<a href="https://github.com/sxuji/samuray-promptlari">altı prompta bak →</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>05 / SÖZLÜK</sub>
-<h3><a href="https://github.com/sxuji/ai-sozluk">ai sözlük</a></h3>
-102 yapay zekâ ve kod terimi, her biri tek cümle ve bir örnekle. sitede de açık.
-<br><br>
-<a href="https://github.com/sxuji/ai-sozluk">terimlere bak →</a>
-</td>
-<td width="50%" valign="top">
-<sub>06 / KAYIT</sub>
-<h3><a href="https://github.com/sxuji/kayit-dugmesi">kayıt düğmesi</a></h3>
-obs ile ekran kaydını tek düğmeyle başlatıp durduran küçük windows aracı. düğme kayda girmez.
-<br><br>
-<a href="https://github.com/sxuji/kayit-dugmesi">nasıl kurulur →</a>
-</td>
-</tr>
-</table>
+tek aracım yapay zekâ. ne yaptığımı ve nasıl yaptığımı [youtube](https://youtube.com/@batuhanartificial)'da sade türkçeyle anlatıyorum.
 
 ## nasıl çalışıyorum
 
