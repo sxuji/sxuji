@@ -19,9 +19,9 @@ tek aracım yapay zekâ. ne yaptığımı ve nasıl yaptığımı [youtube](http
 
 <!-- VIDEOLAR:BASLA -->
 <table><tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=luKFNsUyS9I"><img src="https://i.ytimg.com/vi/luKFNsUyS9I/maxresdefault.jpg" alt="sohbet başlıkların 2,5 yıldır kime gidiyormuş?" width="100%"></a><br><sub>sohbet başlıkların 2,5 yıldır kime gidiyormuş?</sub></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=__YENuZ_8ag"><img src="https://i.ytimg.com/vi/__YENuZ_8ag/maxresdefault.jpg" alt="yapay zekaya yaptırdığın fotoğrafı sakın böyle paylaşma" width="100%"></a><br><sub>yapay zekaya yaptırdığın fotoğrafı sakın böyle paylaşma</sub></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=BHLQfWBbAWY"><img src="https://i.ytimg.com/vi/BHLQfWBbAWY/maxresdefault.jpg" alt="yapay zekaya beş kez &quot;daha iyisini yap&quot; dedim, nokta gezegene dönüştü" width="100%"></a><br><sub>yapay zekaya beş kez &quot;daha iyisini yap&quot; dedim, nokta gezegene dönüştü</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=EYlWv6-VKyU"><img src="https://i.ytimg.com/vi/EYlWv6-VKyU/maxresdefault.jpg" alt="yapay zekanın bulduğu ilaç son aşamada" width="100%"></a><br><sub>yapay zekanın bulduğu ilaç son aşamada</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=c4HIMQGF_kY"><img src="https://i.ytimg.com/vi/c4HIMQGF_kY/maxresdefault.jpg" alt="küçük dükkâna yapay zeka ne işe yarar?" width="100%"></a><br><sub>küçük dükkâna yapay zeka ne işe yarar?</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=LPyw9Q2LkOs"><img src="https://i.ytimg.com/vi/LPyw9Q2LkOs/maxresdefault.jpg" alt="evde öğrenci varsa bu akşam bunu dene" width="100%"></a><br><sub>evde öğrenci varsa bu akşam bunu dene</sub></td>
 </tr></table>
 <!-- VIDEOLAR:BITIS -->
 
